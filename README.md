@@ -190,6 +190,7 @@ Feel free to reach out or collaborate!
 | [0605-can-place-flowers](https://github.com/Sarasbari/DSA-by-saras/tree/master/0605-can-place-flowers) |
 | [0621-task-scheduler](https://github.com/Sarasbari/DSA-by-saras/tree/master/0621-task-scheduler) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Sarasbari/DSA-by-saras/tree/master/0628-maximum-product-of-three-numbers) |
+| [0643-maximum-average-subarray-i](https://github.com/Sarasbari/DSA-by-saras/tree/master/0643-maximum-average-subarray-i) |
 | [0695-max-area-of-island](https://github.com/Sarasbari/DSA-by-saras/tree/master/0695-max-area-of-island) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Sarasbari/DSA-by-saras/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0739-daily-temperatures](https://github.com/Sarasbari/DSA-by-saras/tree/master/0739-daily-temperatures) |
@@ -596,6 +597,7 @@ Feel free to reach out or collaborate!
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sarasbari/DSA-by-saras/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0424-longest-repeating-character-replacement](https://github.com/Sarasbari/DSA-by-saras/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/Sarasbari/DSA-by-saras/tree/master/0567-permutation-in-string) |
+| [0643-maximum-average-subarray-i](https://github.com/Sarasbari/DSA-by-saras/tree/master/0643-maximum-average-subarray-i) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Sarasbari/DSA-by-saras/tree/master/3364-minimum-positive-sum-subarray) |
 ## Linked List
 |  |
