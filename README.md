@@ -204,6 +204,7 @@ Feel free to reach out or collaborate!
 | [0994-rotting-oranges](https://github.com/Sarasbari/DSA-by-saras/tree/master/0994-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/Sarasbari/DSA-by-saras/tree/master/1046-last-stone-weight) |
 | [1048-longest-string-chain](https://github.com/Sarasbari/DSA-by-saras/tree/master/1048-longest-string-chain) |
+| [1202-smallest-string-with-swaps](https://github.com/Sarasbari/DSA-by-saras/tree/master/1202-smallest-string-with-swaps) |
 | [1260-shift-2d-grid](https://github.com/Sarasbari/DSA-by-saras/tree/master/1260-shift-2d-grid) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/Sarasbari/DSA-by-saras/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Sarasbari/DSA-by-saras/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -325,6 +326,7 @@ Feel free to reach out or collaborate!
 | [0853-car-fleet](https://github.com/Sarasbari/DSA-by-saras/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/Sarasbari/DSA-by-saras/tree/master/0973-k-closest-points-to-origin) |
 | [1048-longest-string-chain](https://github.com/Sarasbari/DSA-by-saras/tree/master/1048-longest-string-chain) |
+| [1202-smallest-string-with-swaps](https://github.com/Sarasbari/DSA-by-saras/tree/master/1202-smallest-string-with-swaps) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Sarasbari/DSA-by-saras/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Sarasbari/DSA-by-saras/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1851-minimum-interval-to-include-each-query](https://github.com/Sarasbari/DSA-by-saras/tree/master/1851-minimum-interval-to-include-each-query) |
@@ -362,6 +364,7 @@ Feel free to reach out or collaborate!
 | [0778-swim-in-rising-water](https://github.com/Sarasbari/DSA-by-saras/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Sarasbari/DSA-by-saras/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0994-rotting-oranges](https://github.com/Sarasbari/DSA-by-saras/tree/master/0994-rotting-oranges) |
+| [1202-smallest-string-with-swaps](https://github.com/Sarasbari/DSA-by-saras/tree/master/1202-smallest-string-with-swaps) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Sarasbari/DSA-by-saras/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Backtracking
 |  |
@@ -418,6 +421,7 @@ Feel free to reach out or collaborate!
 | [1071-greatest-common-divisor-of-strings](https://github.com/Sarasbari/DSA-by-saras/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1092-shortest-common-supersequence](https://github.com/Sarasbari/DSA-by-saras/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/Sarasbari/DSA-by-saras/tree/master/1143-longest-common-subsequence) |
+| [1202-smallest-string-with-swaps](https://github.com/Sarasbari/DSA-by-saras/tree/master/1202-smallest-string-with-swaps) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/Sarasbari/DSA-by-saras/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1768-merge-strings-alternately](https://github.com/Sarasbari/DSA-by-saras/tree/master/1768-merge-strings-alternately) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Sarasbari/DSA-by-saras/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -468,6 +472,7 @@ Feel free to reach out or collaborate!
 | [0846-hand-of-straights](https://github.com/Sarasbari/DSA-by-saras/tree/master/0846-hand-of-straights) |
 | [0981-time-based-key-value-store](https://github.com/Sarasbari/DSA-by-saras/tree/master/0981-time-based-key-value-store) |
 | [1048-longest-string-chain](https://github.com/Sarasbari/DSA-by-saras/tree/master/1048-longest-string-chain) |
+| [1202-smallest-string-with-swaps](https://github.com/Sarasbari/DSA-by-saras/tree/master/1202-smallest-string-with-swaps) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Sarasbari/DSA-by-saras/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2013-detect-squares](https://github.com/Sarasbari/DSA-by-saras/tree/master/2013-detect-squares) |
 ## Recursion
@@ -553,6 +558,7 @@ Feel free to reach out or collaborate!
 | [0684-redundant-connection](https://github.com/Sarasbari/DSA-by-saras/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/Sarasbari/DSA-by-saras/tree/master/0695-max-area-of-island) |
 | [0778-swim-in-rising-water](https://github.com/Sarasbari/DSA-by-saras/tree/master/0778-swim-in-rising-water) |
+| [1202-smallest-string-with-swaps](https://github.com/Sarasbari/DSA-by-saras/tree/master/1202-smallest-string-with-swaps) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Sarasbari/DSA-by-saras/tree/master/1584-min-cost-to-connect-all-points) |
 ## Stack
 |  |
@@ -681,6 +687,7 @@ Feel free to reach out or collaborate!
 | [0743-network-delay-time](https://github.com/Sarasbari/DSA-by-saras/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/Sarasbari/DSA-by-saras/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Sarasbari/DSA-by-saras/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1202-smallest-string-with-swaps](https://github.com/Sarasbari/DSA-by-saras/tree/master/1202-smallest-string-with-swaps) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Sarasbari/DSA-by-saras/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Binary Tree
 |  |
