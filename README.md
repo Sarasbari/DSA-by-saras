@@ -274,6 +274,7 @@ Feel free to reach out or collaborate!
 | [1679-max-number-of-k-sum-pairs](https://github.com/Sarasbari/DSA-by-saras/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1768-merge-strings-alternately](https://github.com/Sarasbari/DSA-by-saras/tree/master/1768-merge-strings-alternately) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Sarasbari/DSA-by-saras/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Sarasbari/DSA-by-saras/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
 | ------- |
@@ -429,6 +430,7 @@ Feel free to reach out or collaborate!
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Sarasbari/DSA-by-saras/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/Sarasbari/DSA-by-saras/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Sarasbari/DSA-by-saras/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Sarasbari/DSA-by-saras/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |
