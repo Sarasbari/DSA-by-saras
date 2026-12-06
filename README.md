@@ -216,6 +216,7 @@ Feel free to reach out or collaborate!
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/Sarasbari/DSA-by-saras/tree/master/1899-merge-triplets-to-form-target-triplet) |
 | [2013-detect-squares](https://github.com/Sarasbari/DSA-by-saras/tree/master/2013-detect-squares) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Sarasbari/DSA-by-saras/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Sarasbari/DSA-by-saras/tree/master/2097-valid-arrangement-of-pairs) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Sarasbari/DSA-by-saras/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Sarasbari/DSA-by-saras/tree/master/3364-minimum-positive-sum-subarray) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Sarasbari/DSA-by-saras/tree/master/3513-number-of-unique-xor-triplets-i) |
@@ -698,6 +699,7 @@ Feel free to reach out or collaborate!
 | [1202-smallest-string-with-swaps](https://github.com/Sarasbari/DSA-by-saras/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Sarasbari/DSA-by-saras/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Sarasbari/DSA-by-saras/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Sarasbari/DSA-by-saras/tree/master/2097-valid-arrangement-of-pairs) |
 ## Binary Tree
 |  |
 | ------- |
@@ -788,6 +790,7 @@ Feel free to reach out or collaborate!
 | [0787-cheapest-flights-within-k-stops](https://github.com/Sarasbari/DSA-by-saras/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Sarasbari/DSA-by-saras/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Sarasbari/DSA-by-saras/tree/master/1584-min-cost-to-connect-all-points) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Sarasbari/DSA-by-saras/tree/master/2097-valid-arrangement-of-pairs) |
 ## Bidirectional Search
 |  |
 | ------- |
@@ -819,14 +822,17 @@ Feel free to reach out or collaborate!
 |  |
 | ------- |
 | [0332-reconstruct-itinerary](https://github.com/Sarasbari/DSA-by-saras/tree/master/0332-reconstruct-itinerary) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Sarasbari/DSA-by-saras/tree/master/2097-valid-arrangement-of-pairs) |
 ## Eulerian Path
 |  |
 | ------- |
 | [0332-reconstruct-itinerary](https://github.com/Sarasbari/DSA-by-saras/tree/master/0332-reconstruct-itinerary) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Sarasbari/DSA-by-saras/tree/master/2097-valid-arrangement-of-pairs) |
 ## Semi-Eulerian Graph
 |  |
 | ------- |
 | [0332-reconstruct-itinerary](https://github.com/Sarasbari/DSA-by-saras/tree/master/0332-reconstruct-itinerary) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Sarasbari/DSA-by-saras/tree/master/2097-valid-arrangement-of-pairs) |
 ## Minimum Spanning Tree
 |  |
 | ------- |
