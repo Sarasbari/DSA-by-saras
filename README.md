@@ -215,6 +215,7 @@ Feel free to reach out or collaborate!
 | [1679-max-number-of-k-sum-pairs](https://github.com/Sarasbari/DSA-by-saras/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1851-minimum-interval-to-include-each-query](https://github.com/Sarasbari/DSA-by-saras/tree/master/1851-minimum-interval-to-include-each-query) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/Sarasbari/DSA-by-saras/tree/master/1899-merge-triplets-to-form-target-triplet) |
+| [1929-concatenation-of-array](https://github.com/Sarasbari/DSA-by-saras/tree/master/1929-concatenation-of-array) |
 | [2013-detect-squares](https://github.com/Sarasbari/DSA-by-saras/tree/master/2013-detect-squares) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Sarasbari/DSA-by-saras/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sarasbari/DSA-by-saras/tree/master/2097-valid-arrangement-of-pairs) |
@@ -500,6 +501,7 @@ Feel free to reach out or collaborate!
 | [0043-multiply-strings](https://github.com/Sarasbari/DSA-by-saras/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/Sarasbari/DSA-by-saras/tree/master/0054-spiral-matrix) |
 | [1260-shift-2d-grid](https://github.com/Sarasbari/DSA-by-saras/tree/master/1260-shift-2d-grid) |
+| [1929-concatenation-of-array](https://github.com/Sarasbari/DSA-by-saras/tree/master/1929-concatenation-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Sarasbari/DSA-by-saras/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sarasbari/DSA-by-saras/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Enumeration
