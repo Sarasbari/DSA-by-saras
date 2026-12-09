@@ -1,17 +1,23 @@
 class Solution {
 public:
     bool isAnagram(string s, string t) {
+        // edge case
         if (s.size() != t.size())
             return false;
 
+        // fixed-size freq array
         int freq[26] = {0};
-        for (char c : s)
+
+        // increment the freq
+        for (char c : s) {
             freq[c - 'a']++;
-        for (char c : t)
+        }
+
+        // decrement the freq
+        for (char c : t) {
             freq[c - 'a']--;
 
-        for (int i = 0; i < 26; i++) {
-            if (freq[i] != 0)
+            if (freq[c - 'a'] < 0)
                 return false;
         }
         return true;
