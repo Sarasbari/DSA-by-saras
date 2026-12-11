@@ -199,6 +199,7 @@ Feel free to reach out or collaborate!
 | [0643-maximum-average-subarray-i](https://github.com/Sarasbari/DSA-by-saras/tree/master/0643-maximum-average-subarray-i) |
 | [0695-max-area-of-island](https://github.com/Sarasbari/DSA-by-saras/tree/master/0695-max-area-of-island) |
 | [0705-design-hashset](https://github.com/Sarasbari/DSA-by-saras/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/Sarasbari/DSA-by-saras/tree/master/0706-design-hashmap) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Sarasbari/DSA-by-saras/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0739-daily-temperatures](https://github.com/Sarasbari/DSA-by-saras/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/Sarasbari/DSA-by-saras/tree/master/0746-min-cost-climbing-stairs) |
@@ -490,6 +491,7 @@ Feel free to reach out or collaborate!
 | [0567-permutation-in-string](https://github.com/Sarasbari/DSA-by-saras/tree/master/0567-permutation-in-string) |
 | [0621-task-scheduler](https://github.com/Sarasbari/DSA-by-saras/tree/master/0621-task-scheduler) |
 | [0705-design-hashset](https://github.com/Sarasbari/DSA-by-saras/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/Sarasbari/DSA-by-saras/tree/master/0706-design-hashmap) |
 | [0763-partition-labels](https://github.com/Sarasbari/DSA-by-saras/tree/master/0763-partition-labels) |
 | [0846-hand-of-straights](https://github.com/Sarasbari/DSA-by-saras/tree/master/0846-hand-of-straights) |
 | [0981-time-based-key-value-store](https://github.com/Sarasbari/DSA-by-saras/tree/master/0981-time-based-key-value-store) |
@@ -615,6 +617,7 @@ Feel free to reach out or collaborate!
 | [0295-find-median-from-data-stream](https://github.com/Sarasbari/DSA-by-saras/tree/master/0295-find-median-from-data-stream) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Sarasbari/DSA-by-saras/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0705-design-hashset](https://github.com/Sarasbari/DSA-by-saras/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/Sarasbari/DSA-by-saras/tree/master/0706-design-hashmap) |
 | [0981-time-based-key-value-store](https://github.com/Sarasbari/DSA-by-saras/tree/master/0981-time-based-key-value-store) |
 | [2013-detect-squares](https://github.com/Sarasbari/DSA-by-saras/tree/master/2013-detect-squares) |
 ## Monotonic Stack
@@ -650,6 +653,7 @@ Feel free to reach out or collaborate!
 | [0146-lru-cache](https://github.com/Sarasbari/DSA-by-saras/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/Sarasbari/DSA-by-saras/tree/master/0206-reverse-linked-list) |
 | [0705-design-hashset](https://github.com/Sarasbari/DSA-by-saras/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/Sarasbari/DSA-by-saras/tree/master/0706-design-hashmap) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -751,6 +755,7 @@ Feel free to reach out or collaborate!
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/Sarasbari/DSA-by-saras/tree/master/0572-subtree-of-another-tree) |
 | [0705-design-hashset](https://github.com/Sarasbari/DSA-by-saras/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/Sarasbari/DSA-by-saras/tree/master/0706-design-hashmap) |
 ## Binary Search Tree
 |  |
 | ------- |
