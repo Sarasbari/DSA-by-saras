@@ -178,6 +178,7 @@ Feel free to reach out or collaborate!
 | [0213-house-robber-ii](https://github.com/Sarasbari/DSA-by-saras/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Sarasbari/DSA-by-saras/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Sarasbari/DSA-by-saras/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/Sarasbari/DSA-by-saras/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/Sarasbari/DSA-by-saras/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Sarasbari/DSA-by-saras/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Sarasbari/DSA-by-saras/tree/master/0283-move-zeroes) |
@@ -332,6 +333,7 @@ Feel free to reach out or collaborate!
 | [0169-majority-element](https://github.com/Sarasbari/DSA-by-saras/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Sarasbari/DSA-by-saras/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Sarasbari/DSA-by-saras/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/Sarasbari/DSA-by-saras/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Sarasbari/DSA-by-saras/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Sarasbari/DSA-by-saras/tree/master/0268-missing-number) |
 | [0295-find-median-from-data-stream](https://github.com/Sarasbari/DSA-by-saras/tree/master/0295-find-median-from-data-stream) |
@@ -492,6 +494,7 @@ Feel free to reach out or collaborate!
 | [0202-happy-number](https://github.com/Sarasbari/DSA-by-saras/tree/master/0202-happy-number) |
 | [0208-implement-trie-prefix-tree](https://github.com/Sarasbari/DSA-by-saras/tree/master/0208-implement-trie-prefix-tree) |
 | [0217-contains-duplicate](https://github.com/Sarasbari/DSA-by-saras/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/Sarasbari/DSA-by-saras/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Sarasbari/DSA-by-saras/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Sarasbari/DSA-by-saras/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Sarasbari/DSA-by-saras/tree/master/0347-top-k-frequent-elements) |
@@ -553,6 +556,7 @@ Feel free to reach out or collaborate!
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Sarasbari/DSA-by-saras/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Sarasbari/DSA-by-saras/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Sarasbari/DSA-by-saras/tree/master/0347-top-k-frequent-elements) |
 | [0621-task-scheduler](https://github.com/Sarasbari/DSA-by-saras/tree/master/0621-task-scheduler) |
 | [0912-sort-an-array](https://github.com/Sarasbari/DSA-by-saras/tree/master/0912-sort-an-array) |
@@ -953,6 +957,7 @@ Feel free to reach out or collaborate!
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Sarasbari/DSA-by-saras/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Sarasbari/DSA-by-saras/tree/master/0229-majority-element-ii) |
 ## Radix Sort
 |  |
 | ------- |
