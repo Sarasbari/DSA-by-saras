@@ -9,6 +9,7 @@ public:
                 left++;
             while (left < right && !isalnum(s[right]))
                 right--;
+
             if (tolower(s[left]) != tolower(s[right]))
                 return false;
             left++;
