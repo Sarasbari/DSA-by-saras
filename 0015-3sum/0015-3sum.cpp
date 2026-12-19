@@ -1,35 +1,36 @@
 class Solution {
 public:
     vector<vector<int>> threeSum(vector<int>& nums) {
-        vector<vector<int>> result;
+        vector<vector<int>> ans;
         int n = nums.size();
 
         sort(nums.begin(), nums.end());
 
-        for (int i = 0; i < n; i++) {
+        for (int i = 0; i < n - 2; i++) {
+            // skip first duplicate ele
             if (i > 0 && nums[i] == nums[i - 1])
                 continue;
-
+            if (nums[i] > 0)
+                break;
             int left = i + 1;
             int right = n - 1;
-
             while (left < right) {
-                int total = nums[i] + nums[right] + nums[left];
-
-                if (total == 0) {
-                    result.push_back({nums[i], nums[left], nums[right]});
-                    while (left < right && nums[left] == nums[left + 1])
+                int sum = nums[i] + nums[left] + nums[right];
+                if (sum < 0)
+                    left++;
+                else if (sum > 0)
+                    right--;
+                else {
+                    ans.push_back({nums[i], nums[left], nums[right]});
+                    left++;
+                    right--;
+                    while (left < right && nums[left] == nums[left - 1])
                         left++;
-                    while (left < right && nums[right] == nums[right - 1])
+                    while (left < right && nums[right] == nums[right + 1])
                         right--;
-                    left++;
-                    right--;
-                } else if (total < 0)
-                    left++;
-                else
-                    right--;
+                }
             }
         }
-        return result;
+        return ans;
     }
 };
