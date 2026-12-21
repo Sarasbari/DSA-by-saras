@@ -4,18 +4,22 @@ public:
         int left = 0;
         int right = height.size() - 1;
 
+        int water = 0;
         int leftmax = 0;
         int rightmax = 0;
 
-        int water = 0;
         while (left < right) {
-            if (height[left] <= height[right]) {
-                leftmax = max(leftmax, height[left]);
-                water += leftmax - height[left];
+            if (height[left] < height[right]) {
+                if (height[left] >= leftmax)
+                    leftmax = height[left];
+                else
+                    water += leftmax - height[left];
                 left++;
             } else {
-                rightmax = max(rightmax, height[right]);
-                water += rightmax - height[right];
+                if (height[right] >= rightmax)
+                    rightmax = height[right];
+                else
+                    water += rightmax - height[right];
                 right--;
             }
         }
