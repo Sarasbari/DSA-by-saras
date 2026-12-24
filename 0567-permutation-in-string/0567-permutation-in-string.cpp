@@ -6,18 +6,20 @@ public:
 
         vector<int> need(26, 0);
         vector<int> window(26, 0);
-        for (char c : s1) {
+
+        for (char c : s1)
             need[c - 'a']++;
-        }
         int k = s1.length();
-        for (int i = 0; i < k; i++) {
+
+        for (int i = 0; i < k; i++)
             window[s2[i] - 'a']++;
-        }
+
         if (need == window)
             return true;
+
         for (int right = k; right < s2.length(); right++) {
-            window[s2[right] - 'a']++;     // add new character
-            window[s2[right - k] - 'a']--; // removing character leaving window
+            window[s2[right] - 'a']++;
+            window[s2[right - k] - 'a']--;
             if (need == window)
                 return true;
         }
